@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#d9efff">
+<meta name="description" content="하얀 바다에서 미루루가 전하는 2027년 벨루미의 첫 운세!">
+<title>하얀 바다 신년 오미쿠지 | 시로우미 미루루</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="sky" aria-hidden="true"><div class="sun"></div><div class="cloud c1"></div><div class="cloud c2"></div><div class="cloud c3"></div><div class="cloud c4"></div><div class="wave w1"></div><div class="wave w2"></div><div class="wave w3"></div><span class="star star1">✧</span><span class="star star2">✦</span><span class="star star3">✧</span><span class="star star4">✦</span></div>
+<header class="top"><div class="brand"><span class="brandmark">❄</span><span>시로우미 미루루 <small>SHIROUMI MIRURU</small></span></div><button id="howBtn" class="pill" type="button">이용 안내</button></header>
+<main class="main">
+<section class="intro">
+<div class="year"><span></span> 2027 NEW YEAR <span></span></div>
+<h1>하얀 바다의<br><span>신년 오미쿠지</span></h1>
+<p>하얀 바다에서 새해의 행운을 건져 올려요.<br>인간님에게 찾아올 2027년의 첫 선물은?</p>
+<div class="mascot-scene" aria-hidden="true">
+<div class="orbit o1"></div><div class="orbit o2"></div><span class="bubble b1"></span><span class="bubble b2"></span><span class="bubble b3"></span><span class="bubble b4"></span>
+<div class="beluga"><div class="tail"></div><div class="body"><div class="fin"></div><div class="forehead"></div><div class="face"><i class="eye left"></i><i class="eye right"></i><i class="cheek left"></i><i class="cheek right"></i><i class="smile"></i></div></div><div class="snowcap">❄</div></div>
+<div class="cloudbank"></div><span class="little-star">✦</span><span class="little-star2">✧</span>
+</div>
+<div class="speech"><span>♡</span> 미루루가 인간님의 새해를 응원해요!</div>
+</section>
+<section class="panel" aria-labelledby="drawTitle">
+<div id="drawView">
+<div class="panel-top"><span class="tag">2027 · 하츠모데</span><span class="ticket-no">おみくじ</span></div>
+<h2 id="drawTitle">행운을 뽑아볼까요?</h2>
+<p class="panel-desc">소원을 마음속으로 떠올려 주세요.</p>
+<div class="draw-stage" id="drawStage" aria-hidden="true">
+<div class="spark s1">✧</div><div class="spark s2">✦</div><div class="spark s3">✧</div>
+<div class="fortunebox" id="fortuneBox"><div class="lid"></div><div class="paper-stick"></div><div class="box-front"><div class="crest">❄</div><b>御神籤</b><span>하얀 바다</span><div class="waveband"></div></div></div>
+</div>
+<form id="drawForm">
+<label for="nickname">벨루미 닉네임 <span>선택</span></label>
+<input id="nickname" maxlength="16" placeholder="닉네임을 적어주세요" autocomplete="off">
+<button class="primary" id="drawBtn" type="submit">✦ &nbsp; 신년 운세 뽑기</button>
+</form>
+<p class="tiny">하루 한 번 · 로그인 없이 무료 · 재미로 보는 운세</p>
+</div>
+<div id="resultView" hidden>
+<div class="result-head"><span class="tag">2027 · 하얀 바다</span><span id="dateText" class="ticket-no"></span></div>
+<div id="resultCard" class="result-card">
+<div class="paper-top"><span>おみくじ</span><i>❄</i><span>2027</span></div>
+<div id="resultName" class="result-name"></div>
+<div id="gradeKanji" class="grade-kanji"></div>
+<h2 id="gradeName" class="grade-name"></h2>
+<p id="headline" class="headline"></p>
+<div id="fortuneList" class="fortune-list"></div>
+<div class="lucky"><div><span>행운의 색</span><strong id="colorText"></strong></div><div><span>행운의 ASMR</span><a id="asmrLink" class="asmr-link" target="_blank" rel="noopener noreferrer"><strong id="asmrText"></strong><span class="play-asmr">▶ 영상 보러가기</span></a></div></div>
+<div id="ruruMessage" class="ruru-message"></div>
+<div class="stamp">하얀 바다<br><b>루루</b></div>
+</div>
+<div id="retryArea" class="retry-area" hidden><p>오늘의 걱정은 하얀 바다에 살포시 두고 가요.</p><button id="retryBtn" type="button" class="secondary">나쁜 운세 묶고 다시 뽑기</button></div>
+<div class="actions"><button id="saveBtn" type="button" class="primary">결과 이미지 저장</button><button id="shareBtn" type="button" class="secondary">벨루미와 공유하기</button></div>
+<p class="tiny" id="resultNote">오늘의 운세는 이 브라우저에 저장됩니다.</p>
+</div>
+<div id="comparison" class="comparison" hidden><h3>함께 뽑은 벨루미</h3><ol id="friendList"></ol></div>
+</section>
+</main>
+<footer>🐳💤 &nbsp; WITH BELUMI · 2027 &nbsp; <span>|</span> &nbsp; 재미로 즐기는 새해 이벤트</footer>
+<dialog id="howDialog"><button class="close" id="closeHow" aria-label="닫기">×</button><h2>운세 뽑기 안내</h2><p>하얀 바다의 운세는 대길, 길, 중길, 소길, 말길, 흉, 대흉 중 하나를 무작위로 뽑아요.</p><p>닉네임은 선택 사항이에요. 하루에 한 번 뽑을 수 있고 흉 또는 대흉이 나오면 한 번 더 뽑을 수 있어요. 결과는 브라우저에 저장돼요.</p><p>공유 링크에는 선택한 닉네임과 운세 등급만 포함돼요. 다른 벨루미의 결과와 비교할 수 있어요.</p><p>이 운세는 새해의 작은 재미를 위한 것이며 실제 미래를 예측하지 않아요.</p><button class="primary" id="doneHow">알겠어요!</button></dialog>
+<div id="toast" role="status" aria-live="polite" class="toast"></div>
+<script src="app.js"></script>
+</body>
+</html>
